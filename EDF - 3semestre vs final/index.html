@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cursos gratuitos, especializações e indicações de graduação em tecnologia, design, negócios, engenharia, idiomas e desenvolvimento pessoal.">
+  <title>Educação Sem Fronteiras</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body id="topo">
+
+<header>
+  <h1>Educação Sem Fronteiras</h1>
+  <p>Aprender deve ser para todos</p>
+</header>
+
+<nav aria-label="Navegação principal">
+  <a href="#inicio" data-section="inicio">Início</a>
+  <a href="#sobre" data-section="sobre">Sobre</a>
+  <a href="#suporte" data-section="suporte">Suporte</a>
+  <a href="#equipe" data-section="equipe">Equipe</a>
+</nav>
+
+<main>
+
+  <!-- INÍCIO -->
+  <section id="inicio" class="pagina">
+    <div class="hero">
+      <h2>Transforme seu futuro através da educação</h2>
+      <p>
+        Encontre cursos gratuitos, desenvolva novas habilidades e
+        conquiste oportunidades profissionais sem gastar nada.
+      </p>
+      <button type="button" id="btnExplorar">Explorar Cursos</button>
+    </div>
+
+    <div class="container">
+      <div id="cursos">
+        <h2 class="titulo-secao">Cursos disponíveis</h2>
+
+        <div class="search-box">
+          <input type="text" id="search" placeholder="Buscar cursos..." aria-label="Buscar cursos">
+          <select id="category" aria-label="Filtrar por área">
+            <option value="">Todas as áreas</option>
+            <option value="programacao">Programação</option>
+            <option value="design">Design</option>
+            <option value="negocios">Negócios</option>
+            <option value="engenharia">Engenharia</option>
+            <option value="idiomas">Idiomas</option>
+            <option value="pessoal">Desenvolvimento Pessoal</option>
+            <option value="geral">Diversas áreas</option>
+          </select>
+          <button type="button" id="btnBuscar">Buscar</button>
+        </div>
+
+        <!-- Abas por tipo de curso -->
+        <div class="abas" role="group" aria-label="Filtrar por tipo de curso">
+          <button type="button" class="aba ativa" data-tipo="todos" aria-pressed="true">Todos</button>
+          <button type="button" class="aba" data-tipo="gratuitos" aria-pressed="false">Gratuitos</button>
+          <button type="button" class="aba" data-tipo="especializacoes" aria-pressed="false">Especializações</button>
+          <button type="button" class="aba" data-tipo="graduacoes" aria-pressed="false">Graduações</button>
+        </div>
+
+        <!-- ========== 1) CURSOS GRATUITOS (gerados pelo js/script.js) ========== -->
+        <section id="secGratuitos" class="bloco-cursos" aria-live="polite">
+          <h3 class="titulo-bloco">🎓 Cursos gratuitos</h3>
+          <p class="subtitulo-bloco">Cursos oferecidos por instituições e programas parceiros. A gratuidade pode depender de edital, bolsa, critérios de participação ou turma disponível: confira as condições e se há inscrições abertas no site de cada instituição.</p>
+          <div class="courses" id="courseList"></div>
+        </section>
+
+        <!-- ========== 2) ESPECIALIZAÇÕES (PAGAS) ========== -->
+        <section id="secEspecializacoes" class="bloco-cursos">
+          <h3 class="titulo-bloco">💼 Especializações <span class="selo-pago">pagas</span></h3>
+          <p class="subtitulo-bloco">Cursos e escolas pagos de plataformas e instituições da região do ABCD. Preços, cursos e unidades podem mudar: confirme valor total, matrícula, material, duração e certificado diretamente com a escola antes de contratar.</p>
+          <div class="courses">
+
+            <div class="card curso-card" data-cat="idiomas">
+              <h3>Espanhol</h3>
+              <p><span class="tag">Idiomas</span> <span class="tag tag-local">Online</span></p>
+              <p class="preco">Consulte os valores</p>
+              <a href="https://go.hotmart.com/T108763972L" target="_blank" rel="noopener noreferrer">Ver cursos</a>
+            </div>
+            
+            <div class="card curso-card" data-cat="idiomas">
+              <h3>DEStrava Inglês - O inglês na vida real</h3>
+              <p><span class="tag">Idiomas</span> <span class="tag tag-local">Online</span></p>
+              <p class="preco">Consulte os valores</p>
+              <a href="https://go.hotmart.com/V108763900U" target="_blank" rel="noopener noreferrer">Ver cursos</a>
+            </div>
+
+            <div class="card curso-card" data-cat="engenharia">
+              <h3>Viver de Engenharia</h3>
+              <p><span class="tag">Engenharia</span> <span class="tag tag-local">Online</span></p>
+              <p class="preco">Consulte os valores</p>
+              <a href="https://go.hotmart.com/P108763621L" target="_blank" rel="noopener noreferrer">Ver cursos</a>
+            </div>         
+
+          
+
+            <div class="card curso-card" data-cat="geral">
+              <h3>Administração e Planejamento de Negócios</h3>
+              <p><span class="tag">Diversas áreas</span> <span class="tag tag-local">São Bernardo do Campo</span></p>
+              <p class="preco">Consulte os valores</p>
+              <a href="https://www.sp.senac.br/senac-sao-bernardo-do-campo//cursos-livres/curso-de-administracao-e-planejamento-de-negocios" target="_blank" rel="noopener noreferrer">Ver cursos</a>
+            </div>
+
+                       
+
+            <div class="card curso-card" data-cat="programacao">
+              <h3>Curso de Excel – Expert Cursos</h3>
+              <p><span class="tag">Programação</span> <span class="tag tag-local">Online</span></p>
+              <p class="preco">Consulte os valores</p>
+              <a href="https://go.hotmart.com/O108757539G" target="_blank" rel="noopener noreferrer">Ver cursos</a>
+            </div>
+
+            <div class="card curso-card" data-cat="programacao">
+              <h3>Formação Técnico em Informática 2.0</h3>
+              <p><span class="tag">Programação</span> <span class="tag tag-local">Online</span></p>
+              <p class="preco">Consulte os valores</p>
+              <a href="https://go.hotmart.com/T108757731J" target="_blank" rel="noopener noreferrer">Ver cursos</a>
+            </div>
+
+            <div class="card curso-card" data-cat="programacao">
+              <h3>Formação em Automação Web com Playwright — Do Agile ao CI/CD</h3>
+              <p><span class="tag">Programação</span> <span class="tag tag-local">Online</span></p>
+              <p class="preco">Consulte os valores</p>
+              <a href="https://go.hotmart.com/O108757801X" target="_blank" rel="noopener noreferrer">Ver cursos</a>
+            </div>
+            
+            <div class="card curso-card" data-cat="programacao">
+              <h3>Cursos de Excel e Power BI</h3>
+              <p><span class="tag">Programação</span> <span class="tag tag-local">Online</span></p>
+              <p class="preco">Consulte os valores</p>
+              <a href="https://go.hotmart.com/O108758945V" target="_blank" rel="noopener noreferrer">Ver cursos</a>
+            </div>
+
+            <div class="card curso-card" data-cat="programacao">
+              <h3>Análise de Dados em Python</h3>
+              <p><span class="tag">Programação</span> <span class="tag tag-local">Online</span></p>
+              <p class="preco">Consulte os valores</p>
+              <a href="https://go.hotmart.com/T108759537Y" target="_blank" rel="noopener noreferrer">Ver cursos</a>
+            </div>
+
+            <div class="card curso-card" data-cat="design">
+              <h3>Web Desing</h3>
+              <p><span class="tag">Design</span> <span class="tag tag-local">Online</span></p>
+              <p class="preco">Consulte os valores</p>
+              <a href="https://go.hotmart.com/M108759050V" target="_blank" rel="noopener noreferrer">Ver cursos</a>
+            </div>
+
+            <div class="card curso-card" data-cat="design">
+              <h3>Corel Draw - Do básico ao avançado!</h3>
+              <p><span class="tag">Design</span> <span class="tag tag-local">Online</span></p>
+              <p class="preco">Consulte os valores</p>
+              <a href="https://go.hotmart.com/J108759134Y" target="_blank" rel="noopener noreferrer">Ver cursos</a>
+            </div>
+
+            <div class="card curso-card" data-cat="design">
+              <h3>Adobe Premiere Pro + Adobe Illustrator</h3>
+              <p><span class="tag">Design</span> <span class="tag tag-local">Online</span></p>
+              <p class="preco">Consulte os valores</p>
+              <a href="https://go.hotmart.com/L108759262Q" target="_blank" rel="noopener noreferrer">Ver cursos</a>
+            </div>
+
+            <div class="card curso-card" data-cat="negocios">
+              <h3>SEU NEGÓCIO DO ZERO</h3>
+              <p><span class="tag">Design</span> <span class="tag tag-local">Online</span></p>
+              <p class="preco">Consulte os valores</p>
+              <a href="https://go.hotmart.com/C108759453X" target="_blank" rel="noopener noreferrer">Ver cursos</a>
+            </div>
+
+            <div class="card curso-card" data-cat="design">
+              <h3>Como Começar a Empreender</h3>
+              <p><span class="tag">Design</span> <span class="tag tag-local">Online</span></p>
+              <p class="preco">Consulte os valores</p>
+              <a href="https://go.hotmart.com/M108759486V" target="_blank" rel="noopener noreferrer">Ver cursos</a>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ========== 3) GRADUAÇÕES (INDICAÇÕES) ========== -->
+        <section id="secGraduacoes" class="bloco-cursos">
+          <h3 class="titulo-bloco">🏛️ Graduações <span class="selo-grad">indicações</span></h3>
+          <p class="subtitulo-bloco">Indicações de cursos de faculdade. Consulte a instituição sobre vestibular, bolsas e valores.</p>
+          <div class="courses">
+
+            <div class="card curso-card" data-cat="programacao">
+              <h3>Análise e Desenvolvimento de Sistemas</h3>
+              <p><span class="tag">Programação</span> <span class="tag tag-modalidade">EAD</span></p>
+              <p class="detalhe">Instituição: Nome da instituição</p>
+              <p class="detalhe">Duração: 2,5 anos</p>
+              <a href="https://www.anhanguera.com/graduacao/curso/analise-e-desenvolvimento-de-sistemas/" target="_blank" rel="noopener noreferrer">Ver graduação</a>
+            </div>
+
+            <div class="card curso-card" data-cat="idiomas">
+              <h3>Letras - Português e Inglês - Licenciatura</h3>
+              <p><span class="tag">Idiomas</span> <span class="tag tag-modalidade">Semi-presencial</span></p>
+              <p class="detalhe">Instituição: Nome da instituição</p>
+              <p class="detalhe">Duração: 4 anos</p>
+              <a href="https://www.anhanguera.com/graduacao/curso/letras-portugues-e-ingles-licenciatura/" target="_blank" rel="noopener noreferrer">Ver graduação</a>
+            </div>
+
+            <div class="card curso-card" data-cat="design">
+              <h3>Design Gráfico</h3>
+              <p><span class="tag">Design</span> <span class="tag tag-modalidade">Presencial</span></p>
+              <p class="detalhe">Instituição: Nome da instituição</p>
+              <p class="detalhe">Duração: 2 anos</p>
+              <a href="https://www.anhanguera.com/graduacao/curso/design-bacharelado/" target="_blank" rel="noopener noreferrer">Ver graduação</a>
+            </div>
+
+            <div class="card curso-card" data-cat="negocios">
+              <h3>Administração</h3>
+              <p><span class="tag">Negócios</span> <span class="tag tag-modalidade">Híbrido</span></p>
+              <p class="detalhe">Instituição: Nome da instituição</p>
+              <p class="detalhe">Duração: 4 anos</p>
+              <a href="https://www.anhanguera.com/graduacao/curso/administracao/" target="_blank" rel="noopener noreferrer">Ver graduação</a>
+            </div>
+
+            <div class="card curso-card" data-cat="engenharia">
+              <h3>Engenharia Civil</h3>
+              <p><span class="tag">Engenharia</span> <span class="tag tag-modalidade">Presencial</span></p>
+              <p class="detalhe">Instituição: Nome da instituição</p>
+              <p class="detalhe">Duração: 5 anos</p>
+              <a href="https://www.anhanguera.com/graduacao/curso/engenharia-civil/" target="_blank" rel="noopener noreferrer">Ver graduação</a>
+            </div>
+
+          </div>
+        </section>
+
+        <p class="vazio" id="semResultados" hidden>Nenhum curso encontrado 😕</p>
+      </div>
+
+      <div class="areas">
+        <h3 class="titulo-secao">Áreas profissionais</h3>
+        <p class="dica">Clique em uma área para filtrar os cursos.</p>
+        <div class="courses">
+          <div class="card area" data-cat="programacao" role="button" tabindex="0"><h3>💻 Tecnologia</h3><p>Programação, desenvolvimento e dados</p></div>
+          <div class="card area" data-cat="design" role="button" tabindex="0"><h3>🎨 Design</h3><p>Criação visual e design gráfico</p></div>
+          <div class="card area" data-cat="negocios" role="button" tabindex="0"><h3>📊 Negócios</h3><p>Gestão, marketing e empreendedorismo</p></div>
+          <div class="card area" data-cat="engenharia" role="button" tabindex="0"><h3>🏗️ Engenharia</h3><p>Áreas técnicas e industriais</p></div>
+          <div class="card area" data-cat="idiomas" role="button" tabindex="0"><h3>🗣️ Idiomas</h3><p>Inglês, espanhol e outras línguas</p></div>
+          <div class="card area" data-cat="pessoal" role="button" tabindex="0"><h3>🌱 Desenvolvimento Pessoal</h3><p>Comunicação, carreira e habilidades</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="pagina" hidden>
+    <div class="container">
+      <h2 class="titulo-secao">Sobre o projeto Educação Sem Fronteiras</h2>
+      <p class="texto">
+        O <strong>Educação Sem Fronteiras</strong> nasceu com a missão de tornar o aprendizado acessível para todos, especialmente para pessoas que enfrentam dificuldades financeiras.
+        Acreditamos que a educação é uma ferramenta poderosa para transformar vidas, abrir portas e criar novas oportunidades.
+      </p>
+      <p class="texto">
+        Nosso objetivo é reunir cursos gratuitos de diversas áreas, facilitando o acesso ao conhecimento, reduzindo barreiras educacionais e contribuindo diretamente para a melhoria da empregabilidade, permitindo que mais pessoas conquistem novas oportunidades e transformem seu futuro através da educação.
+      </p>
+    </div>
+  </section>
+
+  <!-- SUPORTE -->
+  <section id="suporte" class="pagina" hidden>
+    <div class="container">
+      <h2 class="titulo-secao">Suporte</h2>
+      <p class="texto">Dúvidas frequentes sobre o projeto:</p>
+      <div class="faq">
+        <details>
+          <summary>Os cursos são realmente gratuitos?</summary>
+          <p>Os cursos da seção "Gratuitos" sim: são oferecidos por instituições e plataformas parceiras (algumas podem cobrar à parte pelo certificado). Já as "Especializações" são pagas e vendidas em plataformas como Hotmart e Eduzz, e as "Graduações" são indicações de faculdades, com valores definidos por cada instituição.</p>
+        </details>
+        <details>
+          <summary>Preciso me cadastrar aqui?</summary>
+          <p>Não. Este site apenas organiza os cursos. Ao clicar em "Acessar curso", você é levado ao site da plataforma, onde pode ser necessário criar uma conta gratuita.</p>
+        </details>
+        <details>
+          <summary>O link de um curso não abre. O que fazer?</summary>
+          <p>Avise nossa equipe de suporte para que o link seja atualizado.</p>
+        </details>
+        <details>
+          <summary>Quero sugerir um curso.</summary>
+          <p>Envie a sugestão para a nossa equipe de Conteúdo e Curadoria de Cursos.</p>
+        </details>
+      
+  </section>
+
+  <!-- EQUIPE -->
+  <section id="equipe" class="pagina" hidden>
+    <div class="container">
+      <h2 class="titulo-secao">Nossa equipe</h2>
+      <p class="texto">Este projeto foi desenvolvido com o objetivo de promover acesso à educação gratuita e oportunidades para todos.</p>
+
+      <div class="courses equipe-grid">
+        <div class="card"><h3>Lukas Tavares Zandoná</h3><p>Design UX/UI</p></div>
+        <div class="card"><h3>Pedro Henrique Junquilho Soares</h3><p>Analista de Requisitos / Especialista em Educação</p></div>
+        <div class="card"><h3>Thiago Marinho Vieira</h3><p>Desenvolvedor Web</p></div>
+        <div class="card"><h3>Leonardo Costa de Oliveira</h3><p>Programador</p></div>
+        <div class="card"><h3>Gustavo Viegas do Prado</h3><p>Especialista em Conteúdo / Curadoria de Cursos</p></div>
+        <div class="card"><h3>Matheus Eduardo Moura Caetano</h3><p>Especialista em Marketing e Comunicação</p></div>
+        <div class="card"><h3>Camilla Vitória de Souza Bezerra</h3><p>Suporte Técnico / Atendimento ao Usuário</p></div>
+        
+        <div class="card"><h3>Thais Murdiga Marciano</h3><p>Coordenadora</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+    <p>Educação Sem Fronteiras</p>
+    <p>Impactando vidas através do conhecimento</p>
+    <p>
+        Instagram:
+        <a href="https://www.instagram.com/educacao_sem.fronteiras?bqrl=bmk4dHJkY2RjZDRj" target="_blank">
+            @educacao_sem.fronteiras
+        </a>
+    </p>
+    <p>
+        Contato:
+        <a href="mailto:contato.educacaosemfronteiras@outlook.com">
+            contato.educacaosemfronteiras@outlook.com
+        </a>
+    </p>
+</footer>
+
+</body>
+</html>
